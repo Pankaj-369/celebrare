@@ -10,7 +10,7 @@ const useFetchPhotos = () => {
       try {
         setLoading(true)
         setError(null)
-        const response = await fetch('https://picsum.photos/v2/list?limit=30')
+        const response = await fetch('https://picsum.photos/v2/list?limit=50')
         if (!response.ok) throw new Error('Failed to fetch photos')
         const data = await response.json()
         setPhotos(data)
